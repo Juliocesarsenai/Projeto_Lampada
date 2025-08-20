@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    border: 1px solid #fff;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;   
+    flex-direction: column;
+    background-color: white;
+    position:relative;
+}
+
+img{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttons {
+    padding: 30px;
+}
+button{
+    padding: 15px;
+    border:2px solid #000;
+    background-color:yellow;
+    border-radius: 30px;
+    
+}
+
+button:hover {
+    cursor:pointer;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura total da tela */
+    margin: 0; /* Remove margens padrão */
+}
